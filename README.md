@@ -43,6 +43,7 @@ São sistemas internos que lidam com dados de clientes, então o código fica em
 | **Conciliação Adim** · financeiro | Lê faturas em PDF e CSV de vários fornecedores, confere com o total impresso e com o CRM, e aponta divergências e valor em risco | Python, React, Vite |
 | **Gente Adim** · RH | Organograma, folha, férias, treinamentos e triagem de currículos com IA, com gravação versionada e tempo real | JavaScript, Supabase Realtime |
 | **Recebíveis Brava Norte** | Comissões e carteira de um empreendimento extraídas de PDFs, com agente de IA e estudo de rentabilidade por link | React 19, Tailwind 4, shadcn/ui, Supabase |
+| **Calculadora de Rentabilidade** | O corretor monta na frente do cliente o estudo de um imóvel: rentabilidade, desencaixe de caixa, renda de aluguel e índices de mercado, com exportação | JavaScript, Chart.js, D3, Three.js |
 | **VINCI** · produto próprio | App de hábitos e metas com XP, sequências, conquistas, lembretes agendados, IA, Stripe e Google Agenda | React, Base44, Deno, Stripe |
 | **Clube de Benefícios Adim** | Site migrado de um gerador de apps para React + Vite, com plugin de build que tira do bundle os dados não publicados | React, Vite, Framer Motion |
 
