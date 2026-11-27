@@ -32,7 +32,7 @@ CRM ─▶ sync a cada 10 min ─▶ Postgres ─▶ regras + auditoria ─▶ P
 
 ## Projetos
 
-A maior parte do meu trabalho é de sistemas internos que lidam com dados de clientes, então o código fica em repositórios privados. Posso apresentar cada um em uma conversa.
+São sistemas internos que lidam com dados de clientes, então o código fica em repositórios privados. Posso apresentar cada um em uma conversa.
 
 | Projeto | O que faz | Tecnologia |
 |---|---|---|
@@ -44,7 +44,7 @@ A maior parte do meu trabalho é de sistemas internos que lidam com dados de cli
 | **Gente Adim** · RH | Organograma, folha, férias, treinamentos e triagem de currículos com IA, com gravação versionada e tempo real | JavaScript, Supabase Realtime |
 | **Recebíveis Brava Norte** | Comissões e carteira de um empreendimento extraídas de PDFs, com agente de IA e estudo de rentabilidade por link | React 19, Tailwind 4, shadcn/ui, Supabase |
 | **VINCI** · produto próprio | App de hábitos e metas com XP, sequências, conquistas, lembretes agendados, IA, Stripe e Google Agenda | React, Base44, Deno, Stripe |
-| [**Clube de Benefícios Adim**](https://github.com/Caiob0g/clube-adim) | Site migrado de um gerador de apps para React + Vite, com plugin de build que tira do bundle os dados não publicados | React, Vite, Framer Motion |
+| **Clube de Benefícios Adim** | Site migrado de um gerador de apps para React + Vite, com plugin de build que tira do bundle os dados não publicados | React, Vite, Framer Motion |
 
 ## Como trabalho
 
